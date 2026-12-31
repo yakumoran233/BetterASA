@@ -6,7 +6,7 @@
 
 ### 怎么下载安装
 1. 点击右侧 **Releases**（或直接打开 Releases 页面）：https://github.com/yakumoran233/BetterASA/releases/latest
-2. 下载 **`更好的方舟.exe`**（约 8 MB 的小型启动器）。
+2. 下载 **`BetterASA-Setup.exe`**（约 8 MB 的小型启动器，下载后直接双击运行）。
 3. 双击它，点击「开始下载并安装」，它会自动下载完整程序、创建桌面图标并打开软件；以后双击桌面图标即可直接启动。
 
 ### 按需下载说明
